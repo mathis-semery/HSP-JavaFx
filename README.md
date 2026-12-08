@@ -79,4 +79,4 @@ Au premier lancement, l'application propose de créer le compte administrateur.
 
 ---
 
-👤 **Mathis Semery**, étudiant BTS SIO SLAM, alternant développeur
+👤 **Mathis Semery**, Bachelor Architecture Logicielle à l'ESGI, alternant développeur
